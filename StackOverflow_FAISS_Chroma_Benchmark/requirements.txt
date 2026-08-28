@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+chromadb
+pandas
+numpy
+psutil
+scikit-learn

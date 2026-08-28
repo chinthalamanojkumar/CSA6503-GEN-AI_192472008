@@ -1,0 +1,10 @@
+groq
+python-dotenv
+requests
+transformers
+torch
+sentence-transformers
+gtts
+pypdf
+Pillow
+openai-whisper

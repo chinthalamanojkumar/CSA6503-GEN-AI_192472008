@@ -1,0 +1,23 @@
+UNIT 3 LAB EXERCISE - AI AND RAG KNOWLEDGE BASE
+
+Artificial Intelligence (AI) is the field of creating systems that can perform tasks requiring human-like intelligence. Machine learning is a branch of AI in which models learn patterns from data.
+
+Text embeddings convert text into numerical vectors that represent semantic meaning. Similar texts tend to have vectors that are close together in vector space. Embeddings make semantic similarity search possible.
+
+Semantic similarity search finds documents or passages that are meaningfully related to a user's query instead of matching only exact keywords.
+
+FAISS stands for Facebook AI Similarity Search. It is a library for efficient similarity search over dense vectors. A FAISS vector database can store embeddings and retrieve the most relevant document chunks.
+
+Retrieval-Augmented Generation, or RAG, combines information retrieval with a language model. First, the system retrieves relevant documents from a vector database. The retrieved context is then provided to a language model so that it can generate an answer grounded in the external documents.
+
+LangChain is a framework for building applications around language models. It provides components for documents, prompts, retrievers, vector stores, and language-model workflows.
+
+A domain-specific chatbot is designed to answer questions about a particular knowledge area. In a RAG chatbot, the vector database supplies relevant domain information before the language model generates the response.
+
+A typical RAG pipeline is: load documents, split or prepare text, create embeddings, store embeddings in a vector database, retrieve relevant passages, send the retrieved context to an LLM, and generate an answer.
+
+Groq provides fast inference for supported large language models through an API. A Groq API key can be used by LangChain to call a Groq-hosted model.
+
+The main advantage of RAG is that the assistant can use information from external documents instead of relying only on information contained in the language model's original training.
+
+This project demonstrates document-based question answering, semantic search, vector retrieval, and a simple AI assistant in one application.

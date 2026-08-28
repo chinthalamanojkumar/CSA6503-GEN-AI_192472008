@@ -1,0 +1,26 @@
+ENGINEERING NOTES - ELECTRICAL TRANSFORMER
+
+A transformer is an electrical device used to transfer electrical energy
+between two or more circuits through electromagnetic induction.
+
+The main parts of a transformer include the core, primary winding,
+secondary winding, insulation, and transformer oil in oil-filled designs.
+
+The transformer core provides a path for magnetic flux. The primary
+winding is connected to the input supply, while the secondary winding
+provides the output voltage.
+
+A transformer can be used to step up or step down AC voltage.
+
+Common transformer problems include overheating, low insulation resistance,
+oil leakage, abnormal noise, and excessive vibration.
+
+Overheating can be caused by overload, poor cooling, high ambient temperature,
+or internal faults.
+
+Regular maintenance includes checking oil level, inspecting bushings,
+checking connections, measuring insulation resistance, and monitoring
+temperature.
+
+If abnormal overheating occurs, the load should be checked and cooling
+equipment should be inspected.

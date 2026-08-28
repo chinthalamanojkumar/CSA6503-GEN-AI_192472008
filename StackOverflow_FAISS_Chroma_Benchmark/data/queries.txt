@@ -1,0 +1,12 @@
+Python error when adding text and number
+Java object access crashes because value is null
+JavaScript object property is missing or undefined
+SQL query returns repeated duplicate rows after a join
+React state update causes component to render again and again
+Git push is rejected by the remote branch
+Docker container stops immediately after starting
+Kubernetes pod keeps restarting with CrashLoopBackOff
+machine learning encoder parameter causes an unexpected keyword error
+database connection fails because too many connections are open
+JavaScript error: Cannot read properties of undefined
+JavaScript code fails because the object property I need does not exist

@@ -1,0 +1,51 @@
+ENGINEERING TROUBLESHOOTING GUIDE
+
+PROBLEM 1: TRANSFORMER OVERHEATING
+
+Possible causes:
+1. Transformer overload.
+2. Poor cooling.
+3. High ambient temperature.
+4. Low oil level.
+5. Internal electrical faults.
+
+Troubleshooting steps:
+1. Check the transformer load.
+2. Reduce the load if it exceeds the rated capacity.
+3. Check the cooling fans and ventilation.
+4. Check the transformer oil level.
+5. Inspect the transformer for abnormal conditions.
+6. Measure temperature and compare it with the normal operating range.
+7. If the problem continues, disconnect the equipment safely and contact a qualified technician.
+
+PROBLEM 2: ABNORMAL TRANSFORMER NOISE
+
+Possible causes:
+1. Loose components.
+2. Mechanical vibration.
+3. Core problems.
+4. Overloading.
+
+Troubleshooting steps:
+1. Check whether the transformer is overloaded.
+2. Inspect accessible mechanical connections.
+3. Check for unusual vibration.
+4. Inspect the transformer core condition if qualified personnel are available.
+5. If abnormal noise continues, perform detailed maintenance inspection.
+
+PROBLEM 3: LOW INSULATION RESISTANCE
+
+Possible causes:
+1. Moisture.
+2. Insulation deterioration.
+3. Contamination.
+4. Aging of insulation.
+
+Troubleshooting steps:
+1. Disconnect the equipment safely.
+2. Inspect insulation for visible damage.
+3. Check for moisture or contamination.
+4. Measure insulation resistance using an appropriate insulation tester.
+5. Clean or dry the equipment when appropriate.
+6. Replace damaged insulation components if required.
+7. Consult qualified maintenance personnel before returning the equipment to service.

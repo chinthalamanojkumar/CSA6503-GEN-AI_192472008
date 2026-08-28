@@ -1,0 +1,121 @@
+query,database,rank,id,topic,score,question,latency_sec
+Python error when adding text and number,FAISS,1,3,Python,0.7219656705856323,Why does Python raise TypeError when adding a string and integer?,0.0001097999993362464
+Python error when adding text and number,FAISS,2,6,Python,0.48620569705963135,Why is my Python function returning None instead of the expected value?,0.0001097999993362464
+Python error when adding text and number,FAISS,3,10,Python,0.3324916660785675,How can I catch multiple exceptions in Python?,0.0001097999993362464
+Python error when adding text and number,FAISS,4,2,Python,0.3083174228668213,How do I read a CSV file with pandas and handle missing values?,0.0001097999993362464
+Python error when adding text and number,FAISS,5,9,Python,0.297426700592041,Why does pip install a package but Python cannot import it?,0.0001097999993362464
+Python error when adding text and number,ChromaDB,1,3,Python,0.7219659090042114,Why does Python raise TypeError when adding a string and integer?,0.010665400001016678
+Python error when adding text and number,ChromaDB,2,6,Python,0.48620569705963135,Why is my Python function returning None instead of the expected value?,0.010665400001016678
+Python error when adding text and number,ChromaDB,3,10,Python,0.3324916958808899,How can I catch multiple exceptions in Python?,0.010665400001016678
+Python error when adding text and number,ChromaDB,4,2,Python,0.30831748247146606,How do I read a CSV file with pandas and handle missing values?,0.010665400001016678
+Python error when adding text and number,ChromaDB,5,9,Python,0.297426700592041,Why does pip install a package but Python cannot import it?,0.010665400001016678
+Java object access crashes because value is null,FAISS,1,11,Java,0.7707922458648682,Why does Java throw NullPointerException when accessing an object field?,0.00021130000095581636
+Java object access crashes because value is null,FAISS,2,141,C#,0.5523176193237305,Why does C# throw NullReferenceException?,0.00021130000095581636
+Java object access crashes because value is null,FAISS,3,111,Android,0.42667555809020996,Why does my Android app crash when opening an activity?,0.00021130000095581636
+Java object access crashes because value is null,FAISS,4,15,Java,0.4236873388290405,Why is my Java thread not starting as expected?,0.00021130000095581636
+Java object access crashes because value is null,FAISS,5,20,Java,0.4124394357204437,Why is my Java program using too much memory?,0.00021130000095581636
+Java object access crashes because value is null,ChromaDB,1,11,Java,0.7707920670509338,Why does Java throw NullPointerException when accessing an object field?,0.003104600000369828
+Java object access crashes because value is null,ChromaDB,2,141,C#,0.5523176193237305,Why does C# throw NullReferenceException?,0.003104600000369828
+Java object access crashes because value is null,ChromaDB,3,111,Android,0.42667561769485474,Why does my Android app crash when opening an activity?,0.003104600000369828
+Java object access crashes because value is null,ChromaDB,4,15,Java,0.4236873388290405,Why is my Java thread not starting as expected?,0.003104600000369828
+Java object access crashes because value is null,ChromaDB,5,20,Java,0.4124394655227661,Why is my Java program using too much memory?,0.003104600000369828
+JavaScript object property is missing or undefined,FAISS,1,23,JavaScript,0.8294406533241272,Why does JavaScript say undefined when I access an object property?,0.00016309999955410603
+JavaScript object property is missing or undefined,FAISS,2,27,JavaScript,0.6849678754806519,Why does JavaScript show Cannot read properties of undefined?,0.00016309999955410603
+JavaScript object property is missing or undefined,FAISS,3,21,JavaScript,0.4735499918460846,Why is my JavaScript promise not resolving?,0.00016309999955410603
+JavaScript object property is missing or undefined,FAISS,4,26,JavaScript,0.4715341627597809,How do I deep clone an object in JavaScript?,0.00016309999955410603
+JavaScript object property is missing or undefined,FAISS,5,25,JavaScript,0.4550486207008362,Why does this JavaScript callback run before my data is ready?,0.00016309999955410603
+JavaScript object property is missing or undefined,ChromaDB,1,23,JavaScript,0.8294403553009033,Why does JavaScript say undefined when I access an object property?,0.00279699999919103
+JavaScript object property is missing or undefined,ChromaDB,2,27,JavaScript,0.6849676370620728,Why does JavaScript show Cannot read properties of undefined?,0.00279699999919103
+JavaScript object property is missing or undefined,ChromaDB,3,21,JavaScript,0.47354990243911743,Why is my JavaScript promise not resolving?,0.00279699999919103
+JavaScript object property is missing or undefined,ChromaDB,4,26,JavaScript,0.47153401374816895,How do I deep clone an object in JavaScript?,0.00279699999919103
+JavaScript object property is missing or undefined,ChromaDB,5,25,JavaScript,0.45504868030548096,Why does this JavaScript callback run before my data is ready?,0.00279699999919103
+SQL query returns repeated duplicate rows after a join,FAISS,1,42,SQL,0.7831597328186035,Why does my SQL JOIN return duplicate records?,4.850000004807953e-05
+SQL query returns repeated duplicate rows after a join,FAISS,2,41,SQL,0.5294135212898254,How do I find duplicate rows in SQL?,4.850000004807953e-05
+SQL query returns repeated duplicate rows after a join,FAISS,3,47,SQL,0.4803604483604431,Why does SQL return NULL after a LEFT JOIN?,4.850000004807953e-05
+SQL query returns repeated duplicate rows after a join,FAISS,4,50,SQL,0.37797075510025024,Why does my SQL GROUP BY query give an error?,4.850000004807953e-05
+SQL query returns repeated duplicate rows after a join,FAISS,5,44,SQL,0.3656961917877197,Why is my SQL query slow on a large table?,4.850000004807953e-05
+SQL query returns repeated duplicate rows after a join,ChromaDB,1,42,SQL,0.783159613609314,Why does my SQL JOIN return duplicate records?,0.0020641999999497784
+SQL query returns repeated duplicate rows after a join,ChromaDB,2,41,SQL,0.5294134020805359,How do I find duplicate rows in SQL?,0.0020641999999497784
+SQL query returns repeated duplicate rows after a join,ChromaDB,3,47,SQL,0.48036038875579834,Why does SQL return NULL after a LEFT JOIN?,0.0020641999999497784
+SQL query returns repeated duplicate rows after a join,ChromaDB,4,50,SQL,0.377970814704895,Why does my SQL GROUP BY query give an error?,0.0020641999999497784
+SQL query returns repeated duplicate rows after a join,ChromaDB,5,44,SQL,0.36569613218307495,Why is my SQL query slow on a large table?,0.0020641999999497784
+React state update causes component to render again and again,FAISS,1,61,React,0.690852165222168,Why is my React component rendering twice?,0.00011549999908311293
+React state update causes component to render again and again,FAISS,2,63,React,0.6820632219314575,Why does React state not update immediately?,0.00011549999908311293
+React state update causes component to render again and again,FAISS,3,67,React,0.6149298548698425,Why does React show an infinite render loop?,0.00011549999908311293
+React state update causes component to render again and again,FAISS,4,69,React,0.5962833166122437,Why is my React form input not updating?,0.00011549999908311293
+React state update causes component to render again and again,FAISS,5,66,React,0.537501335144043,How do I conditionally render a component in React?,0.00011549999908311293
+React state update causes component to render again and again,ChromaDB,1,61,React,0.6908521056175232,Why is my React component rendering twice?,0.0019572999990487006
+React state update causes component to render again and again,ChromaDB,2,63,React,0.682063102722168,Why does React state not update immediately?,0.0019572999990487006
+React state update causes component to render again and again,ChromaDB,3,67,React,0.6149299144744873,Why does React show an infinite render loop?,0.0019572999990487006
+React state update causes component to render again and again,ChromaDB,4,69,React,0.5962832570075989,Why is my React form input not updating?,0.0019572999990487006
+React state update causes component to render again and again,ChromaDB,5,66,React,0.5375011563301086,How do I conditionally render a component in React?,0.0019572999990487006
+Git push is rejected by the remote branch,FAISS,1,87,Git,0.8294166922569275,Why does git push get rejected by the remote repository?,0.000119099999210448
+Git push is rejected by the remote branch,FAISS,2,90,Git,0.6975952386856079,Why does Git show permission denied when pushing?,0.000119099999210448
+Git push is rejected by the remote branch,FAISS,3,82,Git,0.5283823013305664,Why does Git say my branch has diverged?,0.000119099999210448
+Git push is rejected by the remote branch,FAISS,4,84,Git,0.46228963136672974,Why is Git ignoring a file I added to .gitignore?,0.000119099999210448
+Git push is rejected by the remote branch,FAISS,5,88,Git,0.44306254386901855,How do I clone only one branch from Git?,0.000119099999210448
+Git push is rejected by the remote branch,ChromaDB,1,87,Git,0.8294165134429932,Why does git push get rejected by the remote repository?,0.0018534000009822194
+Git push is rejected by the remote branch,ChromaDB,2,90,Git,0.6975952386856079,Why does Git show permission denied when pushing?,0.0018534000009822194
+Git push is rejected by the remote branch,ChromaDB,3,82,Git,0.5283821821212769,Why does Git say my branch has diverged?,0.0018534000009822194
+Git push is rejected by the remote branch,ChromaDB,4,84,Git,0.46228957176208496,Why is Git ignoring a file I added to .gitignore?,0.0018534000009822194
+Git push is rejected by the remote branch,ChromaDB,5,88,Git,0.443062424659729,How do I clone only one branch from Git?,0.0018534000009822194
+Docker container stops immediately after starting,FAISS,1,171,Docker,0.6833688616752625,Why does Docker container exit immediately?,4.9899999794433825e-05
+Docker container stops immediately after starting,FAISS,2,177,Docker,0.6237484216690063,Why does Docker Compose fail to start a service?,4.9899999794433825e-05
+Docker container stops immediately after starting,FAISS,3,180,Docker,0.6003870964050293,How can I debug a running Docker container?,4.9899999794433825e-05
+Docker container stops immediately after starting,FAISS,4,175,Docker,0.5511777997016907,Why can Docker not connect to the daemon?,4.9899999794433825e-05
+Docker container stops immediately after starting,FAISS,5,179,Docker,0.5219573974609375,Why does my Docker container have no internet access?,4.9899999794433825e-05
+Docker container stops immediately after starting,ChromaDB,1,171,Docker,0.6833686828613281,Why does Docker container exit immediately?,0.0017053999999916414
+Docker container stops immediately after starting,ChromaDB,2,177,Docker,0.6237484216690063,Why does Docker Compose fail to start a service?,0.0017053999999916414
+Docker container stops immediately after starting,ChromaDB,3,180,Docker,0.6003869771957397,How can I debug a running Docker container?,0.0017053999999916414
+Docker container stops immediately after starting,ChromaDB,4,175,Docker,0.5511777997016907,Why can Docker not connect to the daemon?,0.0017053999999916414
+Docker container stops immediately after starting,ChromaDB,5,179,Docker,0.5219571590423584,Why does my Docker container have no internet access?,0.0017053999999916414
+Kubernetes pod keeps restarting with CrashLoopBackOff,FAISS,1,181,Kubernetes,0.9064911603927612,Why is my Kubernetes pod stuck in CrashLoopBackOff?,0.00011520000043674372
+Kubernetes pod keeps restarting with CrashLoopBackOff,FAISS,2,188,Kubernetes,0.6659466624259949,How do I restart a Kubernetes deployment?,0.00011520000043674372
+Kubernetes pod keeps restarting with CrashLoopBackOff,FAISS,3,184,Kubernetes,0.5564913153648376,How do I view Kubernetes pod logs?,0.00011520000043674372
+Kubernetes pod keeps restarting with CrashLoopBackOff,FAISS,4,190,Kubernetes,0.5521674156188965,How can I troubleshoot a Kubernetes readiness probe?,0.00011520000043674372
+Kubernetes pod keeps restarting with CrashLoopBackOff,FAISS,5,185,Kubernetes,0.5335952639579773,Why is a Kubernetes deployment not creating pods?,0.00011520000043674372
+Kubernetes pod keeps restarting with CrashLoopBackOff,ChromaDB,1,181,Kubernetes,0.906491219997406,Why is my Kubernetes pod stuck in CrashLoopBackOff?,0.0020100999990972923
+Kubernetes pod keeps restarting with CrashLoopBackOff,ChromaDB,2,188,Kubernetes,0.6659469604492188,How do I restart a Kubernetes deployment?,0.0020100999990972923
+Kubernetes pod keeps restarting with CrashLoopBackOff,ChromaDB,3,184,Kubernetes,0.5564915537834167,How do I view Kubernetes pod logs?,0.0020100999990972923
+Kubernetes pod keeps restarting with CrashLoopBackOff,ChromaDB,4,190,Kubernetes,0.5521674156188965,How can I troubleshoot a Kubernetes readiness probe?,0.0020100999990972923
+Kubernetes pod keeps restarting with CrashLoopBackOff,ChromaDB,5,185,Kubernetes,0.5335954427719116,Why is a Kubernetes deployment not creating pods?,0.0020100999990972923
+machine learning encoder parameter causes an unexpected keyword error,FAISS,1,191,Machine Learning,0.5840935707092285,Why does scikit-learn OneHotEncoder give a parameter error?,0.00011840000115626026
+machine learning encoder parameter causes an unexpected keyword error,FAISS,2,193,Machine Learning,0.4119645357131958,Why is my machine learning model overfitting?,0.00011840000115626026
+machine learning encoder parameter causes an unexpected keyword error,FAISS,3,199,Machine Learning,0.3289931118488312,Why does a classifier have low accuracy?,0.00011840000115626026
+machine learning encoder parameter causes an unexpected keyword error,FAISS,4,197,Machine Learning,0.30566662549972534,Why is my neural network loss not decreasing?,0.00011840000115626026
+machine learning encoder parameter causes an unexpected keyword error,FAISS,5,3,Python,0.2899271845817566,Why does Python raise TypeError when adding a string and integer?,0.00011840000115626026
+machine learning encoder parameter causes an unexpected keyword error,ChromaDB,1,191,Machine Learning,0.5840935707092285,Why does scikit-learn OneHotEncoder give a parameter error?,0.001990700000533252
+machine learning encoder parameter causes an unexpected keyword error,ChromaDB,2,193,Machine Learning,0.4119645357131958,Why is my machine learning model overfitting?,0.001990700000533252
+machine learning encoder parameter causes an unexpected keyword error,ChromaDB,3,199,Machine Learning,0.3289930820465088,Why does a classifier have low accuracy?,0.001990700000533252
+machine learning encoder parameter causes an unexpected keyword error,ChromaDB,4,197,Machine Learning,0.30566662549972534,Why is my neural network loss not decreasing?,0.001990700000533252
+machine learning encoder parameter causes an unexpected keyword error,ChromaDB,5,3,Python,0.28992724418640137,Why does Python raise TypeError when adding a string and integer?,0.001990700000533252
+database connection fails because too many connections are open,FAISS,1,207,Database,0.690902829170227,Why does MySQL report too many connections?,5.450000026030466e-05
+database connection fails because too many connections are open,FAISS,2,137,PHP,0.5923071503639221,Why does PHP show a database connection error?,5.450000026030466e-05
+database connection fails because too many connections are open,FAISS,3,202,Database,0.4957764148712158,How do I create a database connection pool?,5.450000026030466e-05
+database connection fails because too many connections are open,FAISS,4,129,Spring,0.439907968044281,Why does Spring Boot fail to connect to the database?,5.450000026030466e-05
+database connection fails because too many connections are open,FAISS,5,201,Database,0.43918776512145996,Why does PostgreSQL connection fail with authentication error?,5.450000026030466e-05
+database connection fails because too many connections are open,ChromaDB,1,207,Database,0.6909027695655823,Why does MySQL report too many connections?,0.0018127999992429977
+database connection fails because too many connections are open,ChromaDB,2,137,PHP,0.5923072695732117,Why does PHP show a database connection error?,0.0018127999992429977
+database connection fails because too many connections are open,ChromaDB,3,202,Database,0.49577653408050537,How do I create a database connection pool?,0.0018127999992429977
+database connection fails because too many connections are open,ChromaDB,4,129,Spring,0.4399080276489258,Why does Spring Boot fail to connect to the database?,0.0018127999992429977
+database connection fails because too many connections are open,ChromaDB,5,201,Database,0.4391878843307495,Why does PostgreSQL connection fail with authentication error?,0.0018127999992429977
+JavaScript error: Cannot read properties of undefined,FAISS,1,27,JavaScript,0.8027595281600952,Why does JavaScript show Cannot read properties of undefined?,0.00013620000027003698
+JavaScript error: Cannot read properties of undefined,FAISS,2,23,JavaScript,0.7616723775863647,Why does JavaScript say undefined when I access an object property?,0.00013620000027003698
+JavaScript error: Cannot read properties of undefined,FAISS,3,21,JavaScript,0.504969596862793,Why is my JavaScript promise not resolving?,0.00013620000027003698
+JavaScript error: Cannot read properties of undefined,FAISS,4,25,JavaScript,0.4562397003173828,Why does this JavaScript callback run before my data is ready?,0.00013620000027003698
+JavaScript error: Cannot read properties of undefined,FAISS,5,24,JavaScript,0.3685532510280609,How can I fetch JSON data using fetch()?,0.00013620000027003698
+JavaScript error: Cannot read properties of undefined,ChromaDB,1,27,JavaScript,0.80275958776474,Why does JavaScript show Cannot read properties of undefined?,0.0019944000014220364
+JavaScript error: Cannot read properties of undefined,ChromaDB,2,23,JavaScript,0.7616723775863647,Why does JavaScript say undefined when I access an object property?,0.0019944000014220364
+JavaScript error: Cannot read properties of undefined,ChromaDB,3,21,JavaScript,0.5049697756767273,Why is my JavaScript promise not resolving?,0.0019944000014220364
+JavaScript error: Cannot read properties of undefined,ChromaDB,4,25,JavaScript,0.45623987913131714,Why does this JavaScript callback run before my data is ready?,0.0019944000014220364
+JavaScript error: Cannot read properties of undefined,ChromaDB,5,24,JavaScript,0.3685532808303833,How can I fetch JSON data using fetch()?,0.0019944000014220364
+JavaScript code fails because the object property I need does not exist,FAISS,1,23,JavaScript,0.781582236289978,Why does JavaScript say undefined when I access an object property?,0.00012760000026901253
+JavaScript code fails because the object property I need does not exist,FAISS,2,27,JavaScript,0.6133475303649902,Why does JavaScript show Cannot read properties of undefined?,0.00012760000026901253
+JavaScript code fails because the object property I need does not exist,FAISS,3,26,JavaScript,0.526265561580658,How do I deep clone an object in JavaScript?,0.00012760000026901253
+JavaScript code fails because the object property I need does not exist,FAISS,4,21,JavaScript,0.5153247714042664,Why is my JavaScript promise not resolving?,0.00012760000026901253
+JavaScript code fails because the object property I need does not exist,FAISS,5,25,JavaScript,0.4478173553943634,Why does this JavaScript callback run before my data is ready?,0.00012760000026901253
+JavaScript code fails because the object property I need does not exist,ChromaDB,1,23,JavaScript,0.7815822958946228,Why does JavaScript say undefined when I access an object property?,0.001903999998830841
+JavaScript code fails because the object property I need does not exist,ChromaDB,2,27,JavaScript,0.6133476495742798,Why does JavaScript show Cannot read properties of undefined?,0.001903999998830841
+JavaScript code fails because the object property I need does not exist,ChromaDB,3,26,JavaScript,0.526265561580658,How do I deep clone an object in JavaScript?,0.001903999998830841
+JavaScript code fails because the object property I need does not exist,ChromaDB,4,21,JavaScript,0.5153248310089111,Why is my JavaScript promise not resolving?,0.001903999998830841
+JavaScript code fails because the object property I need does not exist,ChromaDB,5,25,JavaScript,0.44781750440597534,Why does this JavaScript callback run before my data is ready?,0.001903999998830841

@@ -1,0 +1,59 @@
+[
+  {
+    "query": "Python error when adding text and number",
+    "faiss_top5_ids": [
+      2,
+      3,
+      6,
+      9,
+      10
+    ],
+    "chroma_top5_ids": [
+      2,
+      3,
+      6,
+      9,
+      10
+    ],
+    "overlap_count": 5,
+    "overlap_percent": 100.0
+  },
+  {
+    "query": "Java object access crashes because value is null",
+    "faiss_top5_ids": [
+      11,
+      15,
+      20,
+      111,
+      141
+    ],
+    "chroma_top5_ids": [
+      11,
+      15,
+      20,
+      111,
+      141
+    ],
+    "overlap_count": 5,
+    "overlap_percent": 100.0
+  },
+  {
+    "query": "JavaScript object property is missing or undefined",
+    "faiss_top5_ids": [
+      21,
+      23,
+      25,
+      26,
+      27
+    ],
+    "chroma_top5_ids": [
+      21,
+      23,
+      25,
+      26,
+      27
+    ],
+    "overlap_count": 5,
+    "overlap_percent": 100.0
+  }
+]
